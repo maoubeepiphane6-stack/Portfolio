@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Epiphane Maoube N’Zore — Développeur web & mobile</title>
+<meta name="description" content="Portfolio d’Epiphane Maoube N’zore, étudiant en Licence MIAGE à l’UPB, développeur React, Spring Boot et Flutter.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#accueil">E<span>.</span>MAOUBE</a>
+    <nav id="menu">
+      <a href="#apropos">À propos</a>
+      <a href="#competences">Compétences</a>
+      <a href="#projets">Projets</a>
+      <a href="#parcours">Parcours</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-cv" href="cv.pdf" target="_blank" rel="noopener">CV</a>
+
+    </nav>
+    <div>
+      <button class="icon-btn" id="theme" aria-label="Changer le thème">◐</button>
+      <button class="icon-btn burger" id="burger" aria-label="Ouvrir le menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero" id="accueil">
+    <div>
+      <div class="eyebrow">Bingerville, Côte d’Ivoire</div>
+      <h1>Epiphane Maoube N’zore</h1>
+      <p class="lead">Étudiant en Master BIG DATA et IA et développeur web &amp; mobile junior. Je conçois des applications avec React, Spring Boot et Flutter, au service de besoins concrets.</p>
+      <div class="cta">
+        <a class="btn" href="#projets">Voir mes projets</a>
+        <a class="btn ghost" href="cv.pdf" target="_blank" rel="noopener">Voir mon CV</a>
+        <a class="btn ghost" href="#contact">Me contacter</a>
+      </div>
+    </div>
+  <img class="avatar" src="C:\Users\MNE\Pictures\PHOTO 2.jpeg" alt="Photo de Maoube">  
+</div>
+
+  <section id="apropos" class="reveal">
+    <h2>À propos</h2>
+    <p>Je suis étudiant en Master à l'Institut Universitaire d'Abidjan . J’aime apprendre de nouveaux langages de programmation et transformer une idée en application utile.</p>
+    <p>Lors de mon stage à la Mairie de Bingerville, j’ai conçu et développé ReclamCI, une plateforme web de gestion des réclamations des citoyens, et découvert l’environnement informatique d’une administration.</p>
+    <div class="chips"><span class="chip">Français : courant</span><span class="chip">Anglais : notions</span><span class="chip">Travail en équipe</span><span class="chip">Respect des délais</span></div>
+  </section>
+
+  <section id="competences" class="reveal">
+    <h2>Compétences</h2>
+    <div class="grid">
+      <div>
+        <div class="skill"><div class="skill-top"><span>HTML / CSS</span><span>85%</span></div><div class="track"><div class="fill" data-w="85"></div></div></div>
+        <div class="skill"><div class="skill-top"><span>JavaScript</span><span>75%</span></div><div class="track"><div class="fill" data-w="75"></div></div></div>
+        <div class="skill"><div class="skill-top"><span>React</span><span>70%</span></div><div class="track"><div class="fill" data-w="70"></div></div></div>
+        <div class="skill"><div class="skill-top"><span>Spring Boot</span><span>65%</span></div><div class="track"><div class="fill" data-w="65"></div></div></div>
+      </div>
+      <div>
+        <div class="skill"><div class="skill-top"><span>PostgreSQL</span><span>80%</span></div><div class="track"><div class="fill" data-w="80"></div></div></div>
+        <div class="skill"><div class="skill-top"><span>Flutter</span><span>60%</span></div><div class="track"><div class="fill" data-w="60"></div></div></div>
+        <div class="skill"><div class="skill-top"><span>Git / GitHub</span><span>80%</span></div><div class="track"><div class="fill" data-w="80"></div></div></div>
+      </div>
+    </div>
+    <div class="chips"><span class="chip">VS Code</span><span class="chip">Git</span><span class="chip">GitHub</span></div>
+  </section>
+
+  <section id="projets" class="reveal">
+    <h2>Projets</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>ReclamCI</h3>
+        <p>Plateforme web de gestion des réclamations des citoyens, réalisée pendant mon stage à la Mairie de Bingerville et base de mon mémoire de fin de cycle.</p>
+        <p>Authentification JWT, rôles (citoyen, agent, administrateur), dépôt de pièces jointes, affectation des réclamations et notifications.</p>
+        <div class="chips"><span class="chip">React</span><span class="chip">Spring Boot</span><span class="chip">PostgreSQL</span></div>
+      </article>
+      <article class="card">
+        <h3>Applications web</h3>
+        <p>Conception d’applications web avec React et Spring Boot dans le cadre de mes projets académiques.</p>
+        <div class="chips"><span class="chip">React</span><span class="chip">Spring Boot</span></div>
+      </article>
+      <article class="card">
+        <h3>Applications mobiles</h3>
+        <p>Développement d’applications mobiles avec Flutter, en équipe et dans le respect des délais.</p>
+        <div class="chips"><span class="chip">Flutter</span></div>
+      </article>
+      <article class="card">
+        <h3>Sites web</h3>
+        <p>Conception de pages web responsives avec HTML, CSS et JavaScript, dont ce portfolio.</p>
+        <div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="parcours" class="reveal">
+    <h2>Parcours</h2>
+    <div class="timeline">
+      <div class="tl-item"><div class="tl-date">2026</div><h3>Stagiaire en informatique</h3><p>Mairie de Bingerville</p>
+        <ul><li>Conception et développement de la plateforme ReclamCI.</li><li>Participation aux tâches informatiques courantes en milieu administratif.</li></ul></div>
+      <div class="tl-item"><div class="tl-date">2023 – 2026</div><h3>Projets académiques en développement d’applications</h3><p>Abidjan</p>
+        <ul><li>HTML, CSS, JavaScript, React, Spring Boot, Flutter et PostgreSQL.</li></ul></div>
+      <div class="tl-item"><div class="tl-date">2026</div><h3>Licence MIAGE</h3><p>Université Polytechnique de Bingerville</p></div>
+      <div class="tl-item"><div class="tl-date">2023</div><h3>Baccalauréat, série D</h3><p>Collège Catholique Notre Dame de Toutes Grâce d’Agnibilekrou</p></div>
+    </div>
+  </section>
+
+  <section id="contact" class="reveal">
+    <h2>Contact</h2>
+    <p>Un projet, un stage, une opportunité ? Écrivez-moi.</p>
+    <ul class="contact-list">
+      <li>✉️ <a href="mailto:maoubeepiphane6@gmail.com">maoubeepiphane6@gmail.com</a></li>
+      <li>📞 <a href="tel:+2250575729288">+225 05 75 72 92 88</a></li>
+      <li>💬 <a href="https://wa.me/2250575729288" target="_blank" rel="noopener">WhatsApp</a></li>
+      <li>📍 Gbagba Extension, Bingerville</li>
+    </ul>
+    <div class="cta"><a class="btn" href="mailto:maoubeepiphane6@gmail.com?subject=Contact%20depuis%20votre%20portfolio">Envoyer un e-mail</a></div>
+  </section>
+</main>
+
+<footer>© <span id="year">2026</span> Epiphane Maoube N’Zore. Tous droits réservés.</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
