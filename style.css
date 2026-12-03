@@ -63,7 +63,9 @@ h1{
 }
 
 .avatar{
-  width:300px;height:300px;border-radius:8px%;background:var(--chip);border:2px solid var(--accent);display:grid;place-items:center;font-size:3.2rem;font-weight:;color:var(--accent)
+  width:300px;
+  height:400px; 
+  background:var(--chip);border:2px solid var(--accent);display:grid;place-items:center;font-size:3.2rem;font-weight:;color:var(--accent)
 }
 
 @media(max-width:720px){.hero{grid-template-columns:1fr;padding-top:50px}.avatar{order:-1;width:120px;height:120px;font-size:2.3rem}}
